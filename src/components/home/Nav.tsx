@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { motion, useMotionValueEvent, useScroll, useSpring, useTransform } from 'framer-motion';
 import Clock from '@/components/ui/Clock';
+import SantaHat from '@/components/xmas/SantaHat';
 import { BusFront } from '@/components/ui/Icons';
 import { sections } from '@/lib/content';
 import { useGateUnlocked } from '@/lib/gate';
@@ -61,8 +62,9 @@ export default function Nav() {
     >
       <div className="flex h-14 items-center justify-between gap-4 px-4 sm:px-8">
         <a href="#telephely" className="group flex items-center gap-3" data-cursor="Fel">
-          <span className="grid h-8 w-8 place-items-center rounded-md bg-signal text-ink transition-transform duration-500 group-hover:rotate-[-8deg]">
+          <span className="relative grid h-8 w-8 place-items-center rounded-md bg-signal text-ink transition-transform duration-500 group-hover:rotate-[-8deg]">
             <BusFront className="h-5 w-5" />
+            <SantaHat className="absolute -left-2 -top-2.5 w-6 -rotate-[18deg]" />
           </span>
           <span className="text-sm font-black uppercase tracking-tight [font-stretch:125%]">
             Volánbusz <span className="text-signal">Nyrt.</span>

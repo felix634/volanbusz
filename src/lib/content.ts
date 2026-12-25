@@ -21,6 +21,14 @@ export const missions: { title: string; status: MissionStatus; img: string }[] =
   { title: 'Danit berizzelni', status: 'Success', img: '/rizz.jpg' },
 ];
 
+// KARÁCSONYI TALÁLKOZÓ (visszaszámláló, budapesti idő)
+export const meetup = {
+  place: 'Guri söröző',
+  when: 'December 27., vasárnap, 18:00',
+  departs: '2026-12-25T00:00:00+01:00', // innen indul a busz a jeleneten
+  arrives: '2026-12-27T18:00:00+01:00',
+};
+
 // Megállók a futószalaghoz (az 1-es járat vonala a szimulátorból)
 export const stops = [
   'Telephely',
@@ -30,12 +38,14 @@ export const stops = [
   'Gimnázium',
   'Ipari Park',
   'Nagyállomás',
+  'Guri söröző',
   'Végállomás',
 ];
 
 // Az oldal szakaszai = a járat megállói (a felső útvonal-csíkhoz)
 export const sections = [
   { id: 'telephely', label: 'Telephely' },
+  { id: 'guri', label: 'Guri söröző' },
   { id: 'csapatkep', label: 'Csapat' },
   { id: 'csapat', label: 'Munkatársak' },
   { id: 'missions', label: 'Küldetések' },

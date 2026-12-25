@@ -4,8 +4,9 @@ import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import SplitFlap from '@/components/ui/SplitFlap';
 import Magnetic from '@/components/ui/Magnetic';
-import Clock from '@/components/ui/Clock';
 import { ArrowDown } from '@/components/ui/Icons';
+import Lights from '@/components/xmas/Lights';
+import SantaHat from '@/components/xmas/SantaHat';
 import { useGateUnlocked } from '@/lib/gate';
 
 const EXPO = [0.16, 1, 0.3, 1] as const;
@@ -46,6 +47,7 @@ function CircleCta() {
 function OncomingBus() {
   return (
     <div className="oncoming absolute bottom-[4%] left-[calc(50%-min(190px,23vw))] w-[min(250px,30vw)] -translate-x-1/2">
+      <SantaHat className="absolute -top-[30%] left-[24%] w-[52%]" />
       <svg viewBox="0 0 240 230" className="block w-full overflow-visible">
         <defs>
           <radialGradient id="hl" cx="50%" cy="50%" r="50%">
@@ -65,7 +67,7 @@ function OncomingBus() {
         {/* célállomás kijelző */}
         <rect x="30" y="20" width="180" height="28" rx="4" fill="#0b0b0a" />
         <text x="120" y="40" textAnchor="middle" fontFamily="monospace" fontSize="15" fontWeight="700" fill="#ffd000" letterSpacing="1.5">
-          01 TELEPHELY
+          01 GURI SÖRÖZŐ
         </text>
         {/* szélvédő */}
         <rect x="22" y="56" width="196" height="86" rx="12" fill="#17222c" />
@@ -105,8 +107,10 @@ export default function Hero() {
     <section
       id="telephely"
       ref={ref}
-      className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden px-4 pb-8 pt-28 sm:px-8 sm:pb-10"
+      className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden px-4 pb-8 pt-36 sm:px-8 sm:pb-10"
     >
+      <Lights className="absolute inset-x-0 top-20" />
+
       {/* fényszóró izzás */}
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_45%_at_50%_100%,rgba(255,208,0,0.16),transparent_70%)]" />
 
@@ -133,11 +137,13 @@ export default function Hero() {
           </div>
           <div>
             <div className="text-paper/35">Útirány</div>
-            <div className="text-paper">Telephely → Végállomás</div>
+            <div className="text-paper">Telephely → Guri söröző</div>
           </div>
           <div>
-            <div className="text-paper/35">Indulás</div>
-            <Clock className="tabular-nums text-signal" />
+            <div className="text-paper/35">Érkezés</div>
+            <a href="#guri" className="text-signal underline-offset-4 hover:underline">
+              Dec. 27. 18:00
+            </a>
           </div>
           <div>
             <div className="text-paper/35">Késés</div>

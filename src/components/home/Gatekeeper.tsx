@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useLenis } from 'lenis/react';
+import Lights from '@/components/xmas/Lights';
 import { unlockGate, useGateUnlocked } from '@/lib/gate';
 import { playBuzz, playChime, playHiss } from '@/lib/sound';
 
@@ -107,6 +108,8 @@ export default function Gatekeeper() {
               </span>
             </div>
 
+            <Lights className="absolute inset-x-0 top-12" />
+
             <h2
               aria-label={TITLE}
               className="mb-10 flex w-full flex-wrap justify-center gap-x-[0.28em] text-center text-[clamp(2.4rem,9.5vw,8.5rem)] font-black uppercase leading-[0.9] tracking-tight [font-stretch:115%]"
@@ -169,7 +172,7 @@ export default function Gatekeeper() {
             </div>
 
             <p className="gate-fade mt-10 px-4 text-center text-xs italic text-muted [animation-delay:1.1s] md:text-sm">
-              Csak a kiválasztottak léphetnek be.
+              Csak a kiválasztottak léphetnek be. Karácsonykor is.
             </p>
           </motion.div>
         )}

@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { motion, useMotionTemplate, useMotionValue, useSpring } from 'framer-motion';
+import SantaHat from '@/components/xmas/SantaHat';
 import { Flip, Tap } from '@/components/ui/Icons';
 
 type Props = {
@@ -72,10 +73,12 @@ export default function MemberCard({ index, total, name, imgNormal, imgFunny, de
           transition={{ duration: 0.9, ease: [0.7, 0, 0.2, 1] }}
           onAnimationComplete={() => setIsAnimating(false)}
         >
+          <SantaHat className="backface-hidden absolute -left-6 -top-9 z-10 w-24 -rotate-[22deg]" />
+
           {/* FRONT SIDE (Sima) */}
           <div className="backface-hidden absolute inset-0 flex flex-col overflow-hidden rounded-[22px] border border-line bg-ink-2 p-3 transition-colors duration-500 group-hover:border-signal/60">
             <div className="flex items-center justify-between px-1 pb-3 pt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-paper/45">
-              <span>Munkatárs</span>
+              <span className="pl-16">Munkatárs</span>
               <span>
                 <span className="text-signal">{pad(index + 1)}</span> / {pad(total)}
               </span>

@@ -111,7 +111,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col gap-4 border-t border-line pt-8 text-sm text-paper/50 md:flex-row md:items-center md:justify-between md:text-base">
-          <p suppressHydrationWarning>&copy; {new Date().getFullYear()} Volánbusz Nyrt. Minden jog fenntartva.</p>
+          <p suppressHydrationWarning>&copy; {new Date().getFullYear()} Volánbusz Nyrt. Minden jog fenntartva. Boldog karácsonyt!</p>
           <p className="flex items-center gap-3 text-xs text-paper/40 md:text-sm">
             <WatchingEye />
             Nem állunk kapcsolatban a valódi Volánbusszal (sajnos). A Lisan al-Gaib figyel téged.

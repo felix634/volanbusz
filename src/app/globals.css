@@ -184,6 +184,15 @@ body {
   to { transform: perspective(400px) rotateX(0); opacity: 1; }
 }
 
+/* Karácsonyi izzósor */
+.xmas-bulb {
+  animation: xmas-bulb 2.4s ease-in-out infinite;
+}
+@keyframes xmas-bulb {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
 /* Kitöltetlen, körvonalas szöveg */
 .text-outline {
   -webkit-text-fill-color: transparent;
@@ -192,6 +201,8 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .grain,
+  .xmas-bulb,
+  .flap-char,
   .animate-road {
     animation: none !important;
   }

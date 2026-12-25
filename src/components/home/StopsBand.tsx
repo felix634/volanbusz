@@ -2,11 +2,11 @@ import Marquee from '@/components/ui/Marquee';
 import { BusFront } from '@/components/ui/Icons';
 import { stops } from '@/lib/content';
 
-// Sárga futószalag a járat megállóival (enyhén megdöntve)
+// Karácsonyi piros futószalag a járat megállóival (enyhén megdöntve)
 export default function StopsBand() {
   return (
     <div className="relative z-20 -my-6 overflow-hidden py-10" aria-hidden>
-      <div className="-rotate-2 bg-signal py-3 text-ink shadow-[0_20px_60px_-20px_rgba(255,208,0,0.45)] sm:py-4">
+      <div className="-rotate-2 bg-[#c8202f] py-3 text-paper shadow-[0_20px_60px_-20px_rgba(200,32,47,0.5)] sm:py-4">
         <Marquee baseVelocity={2.2}>
           {stops.map((s) => (
             <span
